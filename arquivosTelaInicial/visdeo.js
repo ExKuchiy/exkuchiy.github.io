@@ -45,5 +45,5 @@ progressBar.addEventListener('change', function() {
 });
 
 volume.addEventListener('input', function() {
-  video.vol = volume.value / 100;
+  video.vol = volume.value / 10;
 })

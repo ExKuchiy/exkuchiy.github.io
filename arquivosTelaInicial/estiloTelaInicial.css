@@ -1,20 +1,22 @@
+html {
+    background: linear-gradient(135deg, rgb(50,0,50), rgb(255,0,255));
+    min-height: 100vh;
+}
 body {
     display: flex;
-    margin: 0;
-    background-color: lightgray;
-    margin-top: 130px;
 }
 li { 
     list-style: none; 
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     width: 300px;
+    text-align: center;
 }
 li a {
     text-decoration: none;
     color: white;
 }
 a div {
-    width: 300px;
+    /* width: 300px; */
     text-align: center;
     border: 3px solid black;
     transition: transform 0.2s;
@@ -24,10 +26,20 @@ a div {
 a div:hover {
     transform: scale(1.1);
     background-color: rgba(0, 0, 0, 0.6);
+    border-color: transparent;
+    color: rgba(255,255,255,0.6)
 }
 .video {
-    margin-left: 300px;
-    margin-top: 50px;
+    background: black;
+    margin-left: 5vh;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+figcaption {
+    background: linear-gradient(to bottom, rgb(90,90,90), rgb(200,200,200));
+    background-color: white;
+    padding-top: 5px;
 }
 #shrek { height: 500px; }
 button { 
@@ -38,7 +50,7 @@ button {
 #barra-volume {
     position: relative;
     display: inline-block;
-    left: 12px;
+    /* left: 12px; */
 }
 #barra-volume:hover { background-color: transparent; }
 #volImg {
@@ -47,44 +59,49 @@ button {
 }
 #volume {
     position: absolute;
-    right: -10px;
-    bottom: 95px;
-    transform: rotate(-90deg);
-    transform-origin: right;
+    right: -30px;
+    bottom: 30px;
+    /* transform: rotate(-90deg);
+    transform-origin: right; */
     width: 100px;
-    height: 10px;
+    /* height: 10px; */
     display: none;
 }
 #volume::-webkit-slider-thumb { cursor: pointer; }
 #barra-volume:hover #volume { display: block; }
 #progresso { width: 80%; }
 #progresso::-webkit-slider-thumb { cursor: pointer; }
+#duracao {
+    position: relative;
+    bottom: 7px;
+    
+}
 #clica {
     text-align: center;
     border: 5px solid black;
     background-color: transparent;
     border-radius: 5px;
     height: 20px;
-    width: 296px;
     cursor: pointer;
 }
 #clica:hover {
     transform: none;
     border-color: rgba(0, 0, 0, 0.6);
+    color: rgba(0,0,0,0.6);
 }
 #log {
     border: 3px solid ghostwhite;
     border-radius: 50px;
     background-color: lightgray;
-    text-align: center;
-    width: 300px;
+    /* text-align: center; */
+    /* width: 300px; */
 }
 .cromas {
-    margin-top: 50px;
-    margin-left: 25px;
+    margin-top:10vw;
+    margin-left: 50vh;
     background-image: url('/cromatico.gif');
-    width: 250px;
-    height: 250px;
+    width: 350px;
+    height: 350px;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
