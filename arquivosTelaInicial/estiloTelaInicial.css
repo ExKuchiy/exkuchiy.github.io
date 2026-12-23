@@ -16,7 +16,6 @@ li a {
     color: white;
 }
 a div {
-    /* width: 300px; */
     text-align: center;
     border: 3px solid black;
     transition: transform 0.2s;
@@ -50,7 +49,6 @@ button {
 #barra-volume {
     position: relative;
     display: inline-block;
-    /* left: 12px; */
 }
 #barra-volume:hover { background-color: transparent; }
 #volImg {
@@ -61,10 +59,7 @@ button {
     position: absolute;
     right: -30px;
     bottom: 30px;
-    /* transform: rotate(-90deg);
-    transform-origin: right; */
     width: 100px;
-    /* height: 10px; */
     display: none;
 }
 #volume::-webkit-slider-thumb { cursor: pointer; }
@@ -93,8 +88,6 @@ button {
     border: 3px solid ghostwhite;
     border-radius: 50px;
     background-color: lightgray;
-    /* text-align: center; */
-    /* width: 300px; */
 }
 .cromas {
     margin-top:10vw;
